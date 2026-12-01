@@ -24,7 +24,7 @@
         "@eslint/markdown": "9.0.0",
         "@types/node": "26.6.11",
         "astro": "7.4.13",
-        "eslint": "10.15.0",
+        "eslint": "10.16.0",
         "globals": "17.14.0",
         "npm-check-updates": "23.1.1",
         "prettier": "3.10.1",
