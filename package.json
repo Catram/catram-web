@@ -20,7 +20,7 @@
     "devDependencies": {
         "@cloudflare/vitest-plugin": "1.10.3",
         "@eslint/js": "10.0.1",
-        "@eslint/json": "2.1.1",
+        "@eslint/json": "2.1.2",
         "@eslint/markdown": "9.0.0",
         "@types/node": "26.6.11",
         "astro": "7.4.14",
